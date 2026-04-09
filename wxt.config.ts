@@ -33,6 +33,10 @@ export default defineConfig({
 		homepage_url: 'https://oj-hn.com',
 		description: 'Orange Juice makes Hacker News sweeter',
 		browser_specific_settings: {
+			safari: {
+				strict_min_version: '15.4',
+				strict_max_version: '*',
+			},
 			gecko: {
 				id: 'hello@oj-hn.com',
 				// Firefox supports this, but WXT's manifest type does not include it.

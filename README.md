@@ -115,6 +115,10 @@ https://chromewebstore.google.com/detail/orange-juice/jojpnpkbdjfpjjgjhdccgpbifi
 
 https://addons.mozilla.org/en-US/firefox/addon/orange-juice-hn/
 
+## Safari
+
+Supported on macOS, iOS, and iPadOS.
+
 ## From a GitHub release
 
 Download the latest `.zip` from the [releases page](https://github.com/OrangeJuiceExtension/OrangeJuice/releases/latest), then pick your browser:
